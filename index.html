@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="body">
+
+    <!-- TOP NAVBAR -->
+    <header class="header">
+        <div class="logo">
+            <i class="fa-solid fa-star"></i>Daily<span class="logoSpan">Tasks</span>
+        </div>
+
+        <div class="headerRight">
+            <p class="headerDate">Sun, 27 Dec 2026</p>
+            <p class="profile">A</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- HEADING -->
+        <section class="hero">
+
+            <div class="heroText">
+                <div class="hiText">
+                    <p class="heroHi">Good Evening</p>
+                    <i class="fa-regular fa-handshake"></i>
+                </div>
+                <!-- HERO TEXT -->
+                <h1 class="heroTitle">Let's get things done today.</h1>
+                <p class="heroSubTitle">You have 5 tasks, 3 completed. Keep going!</p>
+            </div>
+
+            <!-- HERO CARD -->
+            <div class="heroCard">
+                <p class="heroCardLabel">Today's Progress</p>
+                <h2 class="heroCardNum">60%</h2>
+                <div class="progressBar">
+                    <div class="progressFill"></div>
+                </div>
+                <p class="heroCardSub">3 of 5 tasks done</p>
+            </div>
+        </section>
+
+        <!-- STATS -->
+        <section class="stats">
+            <div class="statCard">
+                <div class="statIcon blue">
+                    <i class="fa-regular fa-file-lines"></i>
+                </div>
+                <div class="statInfo">
+                    <h3 class="statNum">5</h3>
+                    <p class="statLabel">Total Tasks</p>
+                </div>
+            </div>
+
+            <div class="statCard">
+                <div class="statIcon green">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <div class="statInfo">
+                    <h3 class="statNum">3</h3>
+                    <p class="statLabel">Completed</p>
+                </div>
+            </div>
+            <div class="statCard">
+                <div class="statIcon orange">
+                    <i class="fa-solid fa-hourglass"></i>
+                </div>
+                <div class="statInfo">
+                    <h3 class="statNum">2</h3>
+                    <p class="statLabel">Pending</p>
+                </div>
+            </div>
+            <div class="statCard">
+                <div class="statIcon red">
+                    <i class="fa-solid fa-fire"></i>
+                </div>
+                <div class="statInfo">
+                    <h3 class="statNum">2</h3>
+                    <p class="statLabel">High Priority</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORM -->
+        <section class="addCard">
+            <form class="form">
+                <input class="taskInput" type="text" placeholder="What do you need to do?">
+                <input class="dateInput" type="date">
+                <select class="select">
+                    <option>Select Priority</option>
+                    <option>Low Priority</option>
+                    <option>Medium Priority</option>
+                    <option>High Priority</option>
+                </select>
+                <button class="addBtn" type="button">
+                    <p>Add Task</p>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
+        </section>
+
+        <!-- FILTER + SEARCH -->
+        <section class="toolbar">
+            <div class="filters">
+                <button class="filterBtn active">All Tasks</button>
+                <button class="filterBtn">Active</button>
+                <button class="filterBtn">Completed</button>
+            </div>
+            <div class="searchBox">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input class="searchInput" type="text" placeholder="Search tasks...">
+            </div>
+
+        </section>
+
+        <!-- TASK LIST -->
+        <section class="listSection">
+            <ol class="taskList">
+                <li class="taskItem">
+                    <input class="checkBox" type="checkbox">
+                    <div class="taskInfo">
+                        <h3 class="taskTitle">Design new landing page</h3>
+                        <p class="taskDate">Today • 10:00 AM • Design</p>
+                    </div>
+                    <span class="priority high">High</span>
+                    <button class="editBtn"><i class="fa-regular fa-pen-to-square"></i></button>
+                    <button class="delBtn"><i class="fa-regular fa-trash-can"></i></button>
+                </li>
+
+                <li class="taskItem">
+                    <input class="checkBox" type="checkbox">
+                    <div class="taskInfo">
+                        <h3 class="taskTitle">Team meeting with developers</h3>
+                        <p class="taskDate">Today • 12:30 PM • Work</p>
+                    </div>
+                    <span class="priority high">High</span>
+                    <button class="editBtn"><i class="fa-regular fa-pen-to-square"></i></button>
+                    <button class="delBtn"><i class="fa-regular fa-trash-can"></i></button>
+                </li>
+
+                <li class="taskItem">
+                    <input class="checkBox" type="checkbox">
+                    <div class="taskInfo">
+                        <h3 class="taskTitle">Buy groceries for home</h3>
+                        <p class="taskDate">Today • 5:00 PM • Personal</p>
+                    </div>
+                    <span class="priority medium">Medium</span>
+                    <button class="editBtn"><i class="fa-regular fa-pen-to-square"></i></button>
+                    <button class="delBtn"><i class="fa-regular fa-trash-can"></i></button>
+                </li>
+                <li class="taskItem completed">
+                    <input class="checkBox" type="checkbox" checked>
+                    <div class="taskInfo">
+                        <h3 class="taskTitle">Morning workout - 30 min</h3>
+                        <p class="taskDate">Today • 7:00 AM • Health</p>
+                    </div>
+                    <span class="priority low">Low</span>
+                    <button class="editBtn"><i class="fa-regular fa-pen-to-square"></i></button>
+                    <button class="delBtn"><i class="fa-regular fa-trash-can"></i></button>
+                </li>
+                <li class="taskItem completed">
+                    <input class="checkBox" type="checkbox" checked>
+                    <div class="taskInfo">
+                        <h3 class="taskTitle">Read 20 pages of book</h3>
+                        <p class="taskDate">Today • 9:00 PM • Learning</p>
+                    </div>
+                    <span class="priority low">Low</span>
+                    <button class="editBtn"><i class="fa-regular fa-pen-to-square"></i></button>
+                    <button class="delBtn"><i class="fa-regular fa-trash-can"></i></button>`
+                </li>
+            </ol>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p class="footerText">@ 2026 TaskFlow. All rights reserved.</p>
+        </footer>
+    </main>
+
+</body>
+
+</html>
